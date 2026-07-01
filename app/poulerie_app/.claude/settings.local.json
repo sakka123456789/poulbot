@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter pub:*)",
+      "Bash(flutter analyze *)",
+      "Bash(flutter build *)",
+      "Bash(flutter run *)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(jobs -l)",
+      "Bash(flutter devices *)",
+      "Bash(sed -n '60,75p' /home/msi/poulerie_app/lib/screens/dashboard_screen.dart)",
+      "Bash(sed -n '118,130p' /home/msi/poulerie_app/lib/screens/login_screen.dart)",
+      "Bash(sed -n '48,80p' /home/msi/poulerie_app/lib/screens/camera_screen.dart)",
+      "Bash(sed -n '64,80p' /home/msi/poulerie_app/lib/screens/dashboard_screen.dart)",
+      "Bash(sed -n '64,80p' /home/msi/poulerie_app/lib/screens/stats_screen.dart)",
+      "Bash(sed -n '60,70p' /home/msi/poulerie_app/lib/screens/config_screen.dart)",
+      "Bash(sed -n '95,102p' /home/msi/poulerie_app/lib/screens/camera_screen.dart)",
+      "Bash(sed -n '135,142p' /home/msi/poulerie_app/lib/screens/robot_screen.dart)",
+      "Bash(sed -n '187,194p' /home/msi/poulerie_app/lib/screens/stats_screen.dart)",
+      "Bash(sed -n '135,142p' /home/msi/poulerie_app/lib/screens/config_screen.dart)",
+      "Bash(sed -n '86,92p' /home/msi/poulerie_app/lib/screens/dashboard_screen.dart)",
+      "Bash(sed -n '138,144p' /home/msi/poulerie_app/lib/screens/robot_screen.dart)",
+      "Bash(sed -n '190,196p' /home/msi/poulerie_app/lib/screens/stats_screen.dart)",
+      "Bash(sed -n '138,144p' /home/msi/poulerie_app/lib/screens/config_screen.dart)",
+      "Bash(sed -n '137,155p' /home/msi/poulerie_app/lib/screens/robot_screen.dart)",
+      "Bash(sed -n '189,207p' /home/msi/poulerie_app/lib/screens/stats_screen.dart)",
+      "Bash(sed -n '137,155p' /home/msi/poulerie_app/lib/screens/config_screen.dart)",
+      "Bash(sed -n '73,79p' /home/msi/poulerie_app/lib/screens/camera_screen.dart)",
+      "Bash(sed -n '97,108p' /home/msi/poulerie_app/lib/screens/camera_screen.dart)",
+      "Bash(curl -s http://192.168.1.161:5000/health)",
+      "Bash(python3 -m json.tool)",
+      "Bash(python3 -c \"import ast; ast.parse\\(open\\('/home/msi/api_complete.py'\\).read\\(\\)\\); print\\('✅ Syntax OK'\\)\")"
+    ]
+  }
+}

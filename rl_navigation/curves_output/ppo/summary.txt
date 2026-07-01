@@ -1,0 +1,38 @@
+PoulBot PPO Training Summary
+Generated: 2026-05-04
+========================================
+
+DATA
+  Total episodes (main dataset): 21
+  Total steps (main dataset):    5,711
+  Log files (episodes):          186
+  Combined log steps:            365,474
+
+BEST PERFORMANCE
+  Best episode:     #4 (reward: 667.46)
+  Best min distance: 0.243 m
+  Successes (<0.15m): 0/21
+
+FINAL METRICS (last 5 episodes)
+  Mean total reward:  241.12
+  Mean steps:         180
+  Mean distance:      0.432 m
+
+CHECKPOINTS
+  Number:       30
+  Range:        10,000 – 300,000 steps
+
+EVALUATIONS
+  Timesteps:    200k, 210k, 220k, 230k, 240k
+  Best eval:    820.13 @ 220k steps
+  Worst eval:   516.85
+
+ACTIONS (main dataset)
+  Action 0: 2,941 (51.5%)
+  Action 1: 1,155 (20.2%)
+  Action 2: 1,615 (28.3%)
+
+ZONES (recent 25 episodes)
+  GREEN: 59,253 (96.5%)
+  RED: 2,008 (3.3%)
+  OTHER: 158 (0.3%)

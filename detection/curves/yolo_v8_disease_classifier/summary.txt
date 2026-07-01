@@ -1,0 +1,8 @@
+Model: YOLOv8 — Disease Classifier (13 classes)
+Date: 2026-05-04
+Total epochs: 60
+Best epoch: 45
+Best Top-1 Accuracy: 0.9968
+Best Top-5 Accuracy: 1.0000
+Final train loss: 0.0174
+Final val loss: 0.0351

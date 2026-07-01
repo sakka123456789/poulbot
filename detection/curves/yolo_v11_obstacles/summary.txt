@@ -1,0 +1,10 @@
+Model: YOLOv11 v3 — Obstacle Detection (11 classes)
+Date: 2026-05-04
+Total epochs: 100
+Best epoch: 89
+Best mAP50: 0.7782
+Best mAP50-95: 0.5109
+Precision @ best epoch: 0.9044
+Recall @ best epoch: 0.6902
+Final train box_loss: 0.6970
+Final val box_loss: 1.3842

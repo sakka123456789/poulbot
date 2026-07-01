@@ -1,0 +1,10 @@
+Model: YOLOv8 — Chicken Detection (13 classes)
+Date: 2026-05-04
+Total epochs: 45
+Best epoch: 45
+Best mAP50: 0.4771
+Best mAP50-95: 0.1670
+Precision @ best epoch: 0.5979
+Recall @ best epoch: 0.4975
+Final train box_loss: 1.1019
+Final val box_loss: 2.4445

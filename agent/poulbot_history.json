@@ -1,0 +1,788 @@
+[
+  {
+    "timestamp": "2026-05-03T12:04:40.294150",
+    "user": "how many obstacles",
+    "agent": "No obstacle data available yet. The obstacle screen will scan automatically once a camera frame is available.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-05-03T12:04:49.745084",
+    "user": "where are they located?",
+    "agent": "No obstacle data available yet. The obstacle screen will scan automatically once a camera frame is available.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-05-03T12:05:35.735042",
+    "user": "what is the status",
+    "agent": "Robot at X:2.30m Y:1.10m, heading 0.0\u00b0, traveled 15.2m. Chickens: 0 total, 0 sick. Obstacles: 0. Mission running for 1565 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-03T12:07:21.571241",
+    "user": "how many obstacles",
+    "agent": "Detected 9 obstacle(s): table, chaises, personne assise, colonne d\u00e9corative, verre/boisson, ordinateur portable. Recommended action: STOP.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-05-03T12:07:40.702994",
+    "user": "where are they?",
+    "agent": "Based on the last automatic scan, 15 obstacle(s) detected: chaises, table, colonne, personne assise, laptop, documents/papiers. Last scan: 2026-05-03 12:07.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-05-03T12:07:57.680700",
+    "user": "what is the status",
+    "agent": "Robot at X:1.62m Y:3.91m, heading 30.0\u00b0, traveled 6418.7m. Chickens: 0 total, 0 sick. Obstacles: 13. Mission running for 1 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-03T12:08:27.170214",
+    "user": "send daily report",
+    "agent": "Report generated but email could not be sent. Check SMTP credentials.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-03T12:15:41.314661",
+    "user": "send the mail",
+    "agent": "Report generated but email could not be sent. Check SMTP credentials.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-03T12:20:17.887686",
+    "user": "send disease report by email",
+    "agent": "Disease report sent by email to veterinarian and manager.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-03T12:22:43.651825",
+    "user": "send the mail",
+    "agent": "Disease report sent by email to veterinarian and manager.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-03T12:23:02.681381",
+    "user": "the position?",
+    "agent": "Robot at X:3.64m Y:1.18m, heading -42.5\u00b0, traveled 4943.2m. Chickens: 0 total, 0 sick. Obstacles: 4. Mission running for 0 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-03T12:23:13.787356",
+    "user": "the status",
+    "agent": "Robot at X:5.88m Y:1.03m, heading 44.7\u00b0, traveled 6498.1m. Chickens: 0 total, 0 sick. Obstacles: 5. Mission running for 0 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-04T11:17:16.042639",
+    "user": "what is the status of the robot",
+    "agent": "Robot at X:7.30m Y:3.29m, heading -36.8\u00b0, traveled 15.6m. Chickens: 0 total, 0 sick. Obstacles: 0. Mission running for 0 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-04T11:17:33.835673",
+    "user": "good morning my agent",
+    "agent": "Good morning! I'm PoulBot, your poultry farm patrol assistant. Ready to help.",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-05-04T11:18:09.875343",
+    "user": "i wanna you send me a mail about deseases",
+    "agent": "Disease report sent by email to veterinarian and manager.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-04T11:18:21.249678",
+    "user": "thank you",
+    "agent": "You're welcome! I'm here to help monitor your farm.",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-05-04T16:36:55.220885",
+    "user": "status",
+    "agent": "Robot at X:5.24m Y:3.37m, heading 44.9\u00b0, traveled 719.3m. Chickens: 0 total, 0 sick. Obstacles: 0. Mission running for 0 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-04T16:37:09.964167",
+    "user": "position",
+    "agent": "Robot at X:4.00m Y:1.02m, heading -33.8\u00b0, traveled 2049.9m. Chickens: 0 total, 0 sick. Obstacles: 3. Mission running for 0 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-04T16:37:23.583830",
+    "user": "poule?",
+    "agent": "No disease scan data available yet. Please open the Camera screen to start monitoring.",
+    "intent": "scan_anomalies"
+  },
+  {
+    "timestamp": "2026-05-04T16:37:48.756357",
+    "user": "send the mail",
+    "agent": "Disease report sent by email to veterinarian and manager.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-04T16:38:05.673934",
+    "user": "when the daily mail will be sent",
+    "agent": "Daily reports are scheduled for 18:00 each evening. Next report will be sent automatically.",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-05-04T16:38:20.314716",
+    "user": "thank you",
+    "agent": "You're welcome! I'm here to help monitor the farm. Stay safe!",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-05-04T16:38:30.675488",
+    "user": "start moving",
+    "agent": "Robot starting patrol movement. Heading updated to -39.6\u00b0.",
+    "intent": "move"
+  },
+  {
+    "timestamp": "2026-05-05T09:52:59.552244",
+    "user": "the status",
+    "agent": "Robot at X:1.36m Y:1.02m, heading 44.8\u00b0, traveled 11.9m. Chickens: 0 total, 0 sick. Obstacles: 0. Mission running for 0 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-05T09:53:34.881666",
+    "user": "good morning",
+    "agent": "Good morning! I'm PoulBot, monitoring the poultry farm. How can I help?",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-05-05T09:53:49.319492",
+    "user": "the position?",
+    "agent": "Robot at X:3.40m Y:1.03m, heading -33.1\u00b0, traveled 46.6m. Chickens: 0 total, 0 sick. Obstacles: 0. Mission running for 1 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-05T11:03:48.370282",
+    "user": "give the status of the robot",
+    "agent": "Robot at X:3.22m Y:1.43m, heading 31.6\u00b0, traveled 5556.2m. Chickens: 6 total, 6 sick. Obstacles: 4. Mission running for 1 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-05T11:04:13.737907",
+    "user": "send me the mail",
+    "agent": "Disease report sent by email to veterinarian and manager.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-05T11:05:16.308477",
+    "user": "the mail svp",
+    "agent": "Disease report sent by email to veterinarian and manager.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-06T11:05:31.660869",
+    "user": "the position",
+    "agent": "Robot at X:0.22m Y:3.99m, heading -10.5\u00b0, traveled 430.6m. Chickens: 0 total, 0 sick. Obstacles: 0. Mission running for 0 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-06T11:07:58.780804",
+    "user": "give me the status",
+    "agent": "Robot at X:3.56m Y:3.09m, heading 10.8\u00b0, traveled 1908.3m. Chickens: 0 total, 0 sick. Obstacles: 0. Mission running for 0 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-06T11:08:12.501809",
+    "user": "the status",
+    "agent": "Robot at X:6.28m Y:3.69m, heading -41.6\u00b0, traveled 3020.7m. Chickens: 0 total, 0 sick. Obstacles: 7. Mission running for 0 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-06T11:08:45.367883",
+    "user": "what are the obstacles",
+    "agent": "Based on the last automatic scan, 11 obstacle(s) detected: fen\u00eatres/baies vitr\u00e9es, table, chaises/fauteuils, personnes, bouteilles. Last scan: 2026-05-06 11:08.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-05-06T11:09:00.829701",
+    "user": "deseases",
+    "agent": "Based on the last scan, 1 out of 1 chickens are sick. Diseases detected: Coryza(1). Scan performed at 2026-05-06 11:08.",
+    "intent": "scan_anomalies"
+  },
+  {
+    "timestamp": "2026-05-06T11:09:18.825290",
+    "user": "send me the mail",
+    "agent": "Disease report sent by email to veterinarian and manager.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-06T11:11:10.363261",
+    "user": "when the daily mail will be sent",
+    "agent": "Daily disease reports are scheduled for 18:00 UTC. You can request reports anytime manually.",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-05-06T11:11:27.457762",
+    "user": "thank you",
+    "agent": "You're welcome! PoulBot is here to help monitor your farm. Stay safe!",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-05-06T11:12:04.167168",
+    "user": "i want that your responses be only in english",
+    "agent": "Understood. All my responses will be in English only from now on.",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-05-06T19:27:29.591772",
+    "user": "give me the status",
+    "agent": "Robot at X:4.80m Y:3.90m, heading -4.2\u00b0, traveled 10276.5m. Chickens: 0 total, 0 sick. Obstacles: 2. Mission running for 1 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-06T19:27:55.461468",
+    "user": "i don't have chikens now",
+    "agent": "Understood. No chickens currently on the farm. Robot will continue patrolling and monitoring.",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-05-06T19:28:25.887811",
+    "user": "send me the  daily mail",
+    "agent": "Disease report sent by email to veterinarian and manager.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-09T01:50:23.786922",
+    "user": "what is the status",
+    "agent": "Robot at X:0.56m Y:1.01m, heading -34.1\u00b0, traveled 70.7m. Chickens: 1 total, 1 sick. Obstacles: 3. Mission running for 1 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-09T01:50:43.621532",
+    "user": "send me the mail",
+    "agent": "Disease report sent by email to veterinarian and manager.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-09T01:53:13.094900",
+    "user": "c'est quoi un robot",
+    "agent": "A robot is an automated machine designed to perform tasks. PoulBot patrols farms to monitor chicken health.",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-05-09T01:53:45.483795",
+    "user": "d\u00e9finir le 5G",
+    "agent": "5G is fifth-generation wireless technology enabling faster data speeds and connectivity for devices.",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-05-09T01:54:23.847278",
+    "user": "arduino",
+    "agent": "Arduino is an open-source microcontroller platform used for robotics and automation projects.",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-05-09T10:55:02.166940",
+    "user": "the status",
+    "agent": "Robot at X:6.04m Y:1.73m, heading 36.1\u00b0, traveled 15.6m. Chickens: 0 total, 0 sick. Obstacles: 0. Mission running for 0 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-09T10:55:24.297845",
+    "user": "and now",
+    "agent": "Robot at X:2.48m Y:3.70m, heading 23.7\u00b0, traveled 34.8m. Chickens: 0 total, 0 sick. Obstacles: 0. Mission running for 1 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-09T10:56:00.022614",
+    "user": "obstacles",
+    "agent": "Based on the last automatic scan, 5 obstacle(s) detected: Moteur, personne, structure m\u00e9tallique/barri\u00e8re, mur avec d\u00e9coration, c\u00e2bles \u00e9lectriques. Last scan: 2026-05-09 10:55.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-05-09T10:56:14.870765",
+    "user": "now",
+    "agent": "Based on the last automatic scan, 4 obstacle(s) detected: personne, mur_decoratif, comptoir, objet_sombre_non_identifie. Last scan: 2026-05-09 10:56.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-05-09T10:56:31.357335",
+    "user": "now",
+    "agent": "Based on the last automatic scan, 4 obstacle(s) detected: personne, mur_decoratif, comptoir, objet_sombre_non_identifie. Last scan: 2026-05-09 10:56.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-05-09T11:04:17.007687",
+    "user": "what is the capital of France?",
+    "agent": "I am PoulBot Assistant, specialized for poultry farm monitoring only. I can help you with chicken health, obstacles, robot navigation, and farm reports. Please ask me about the farm.",
+    "intent": "out_of_scope"
+  },
+  {
+    "timestamp": "2026-05-09T11:04:20.252030",
+    "user": "tell me a joke",
+    "agent": "I am PoulBot Assistant, specialized for poultry farm monitoring only. I can help you with chicken health, obstacles, robot navigation, and farm reports. Please ask me about the farm.",
+    "intent": "out_of_scope"
+  },
+  {
+    "timestamp": "2026-05-09T11:04:31.314630",
+    "user": "how many obstacles",
+    "agent": "No obstacle data available yet. The obstacle screen will scan automatically once a camera frame is available.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-05-09T11:04:36.537444",
+    "user": "are the chickens sick?",
+    "agent": "No disease scan data available yet. Please open the Camera screen to start monitoring.",
+    "intent": "scan_anomalies"
+  },
+  {
+    "timestamp": "2026-05-09T11:04:37.970680",
+    "user": "what is the robot status",
+    "agent": "Robot at X:0.00m Y:0.00m, heading 0.0\u00b0, traveled 0.0m. Chickens: 0 total, 0 sick. Obstacles: 0.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-09T11:07:19.344953",
+    "user": "what is 5G",
+    "agent": "I am PoulBot Assistant, specialized for poultry farm monitoring only. I can help you with chicken health, obstacles, robot navigation, and farm reports. Please ask me about the farm.",
+    "intent": "out_of_scope"
+  },
+  {
+    "timestamp": "2026-05-09T11:25:21.547719",
+    "user": "send report",
+    "agent": "Generating PDF report and sending to veterinarian and manager. Please wait.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-09T11:26:57.975562",
+    "user": "send me the mail",
+    "agent": "Generating PDF report and sending to veterinarian and manager. Please wait.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-09T11:34:38.837997",
+    "user": "send the mail",
+    "agent": "Generating PDF report and sending to veterinarian and manager. Please wait.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-13T10:18:34.282422",
+    "user": "the status",
+    "agent": "Robot at X:5.10m Y:3.96m, heading 32.3\u00b0, traveled 6.5m. Chickens: 0 total, 0 sick. Obstacles: 0. Mission running for 0 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-13T10:19:05.688815",
+    "user": "give me the obstacles",
+    "agent": "Detected 15 obstacle(s): Tremie, personnes, chaises, tables, pilier, comptoir, refrigerateur. Recommended action: STOP.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-05-13T10:19:29.648613",
+    "user": "send me the mail",
+    "agent": "Generating PDF report and sending to veterinarian and manager. Please wait.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-13T10:19:57.192540",
+    "user": "when the daily mail will be sent",
+    "agent": "Daily health reports are sent automatically at 18:00 UTC. Next report scheduled for today at 18:00.",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-05-14T11:30:39.956159",
+    "user": "the status",
+    "agent": "Robot at X:7.42m Y:3.25m, heading 14.0\u00b0, traveled 2119.4m. Chickens: 0 total, 0 sick. Obstacles: 0. Mission running for 0 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-14T11:31:01.424738",
+    "user": "the status",
+    "agent": "Robot at X:3.48m Y:2.81m, heading 5.5\u00b0, traveled 4509.5m. Chickens: 0 total, 0 sick. Obstacles: 0. Mission running for 1 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-14T11:31:26.103775",
+    "user": "the status",
+    "agent": "Robot at X:0.64m Y:3.27m, heading 45.0\u00b0, traveled 7169.4m. Chickens: 0 total, 0 sick. Obstacles: 0. Mission running for 1 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-14T11:31:43.615777",
+    "user": "the obstacles",
+    "agent": "Detected 10 obstacle(s): Ventilateur, Tremie, personne, ordinateur_portable, bouteille_eau, colonnes, ecrans_TV. Recommended action: STOP.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-05-14T11:50:02.453256",
+    "user": "what is the status",
+    "agent": "Robot at X:1.23m Y:0.45m, heading 90.0\u00b0, traveled 5.6m. Chickens: 12 total, 3 sick. Obstacles: 2. Mission running for 170 min.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-14T11:50:32.336425",
+    "user": "what is the status",
+    "agent": "Robot at X:0.00m Y:0.00m, heading 0.0\u00b0, traveled 0.0m. Chickens: 0 total, 0 sick. Obstacles: 0.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-14T11:52:19.509814",
+    "user": "what is the status",
+    "agent": "Robot: X=1.50m Y=0.30m heading=45.0\u00b0 dist=8.2m. Mission: 172 min. | Chickens: no scan done yet. | Obstacles: no scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-14T11:52:21.004155",
+    "user": "what is the status",
+    "agent": "Robot: X=1.50m Y=0.30m heading=45.0\u00b0 dist=8.2m. Mission: 172 min. | Chickens: 10 detection(s), 3 sick (coccidiosis(3)). | Obstacles: 2 obstacle(s): bucket, chair.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-14T11:53:52.036907",
+    "user": "the status",
+    "agent": "Robot: X=3.64m Y=2.87m heading=-31.6\u00b0 dist=2424.0m. Mission: 0 min. | Chickens: 4 detection(s), 4 sick (Coryza(4)). | Obstacles: no scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-14T11:58:07.146643",
+    "user": "what is the status",
+    "agent": "Robot: X=1.50m Y=0.30m heading=45.0\u00b0 dist=8.2m. Mission: 118 min. | Chickens: 8 detection(s), 2 sick (coccidiosis(2)). | Obstacles: no camera frame available.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-14T11:59:31.802386",
+    "user": "the status",
+    "agent": "Robot: X=6.26m Y=2.06m heading=-8.0\u00b0 dist=3675.9m. Mission: 0 min. | Chickens: 5 detection(s), 5 sick (Coryza(5)). | Obstacles: 10 obstacle(s): personne, tables et chaises, colonne, bouteille, ordinateur portable \u2192 STOP.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-14T12:11:02.115921",
+    "user": "the status",
+    "agent": "Robot: X=0.44m Y=2.25m heading=-4.6\u00b0 dist=3253.7m. Mission: 0 min. | Chickens: no disease scan done yet. | Obstacles: 8 obstacle(s): Ventilateur, personne, ordinateur/\u00e9cran, colonne, mobilier/table \u2192 STOP.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-14T12:17:58.189540",
+    "user": "the status",
+    "agent": "Robot: X=4.06m Y=1.07m heading=5.9\u00b0 dist=2424.5m. Mission: 0 min. | Chickens: no disease scan done yet. | Obstacles: 8 obstacle(s): piliers/colonnes, personnes, bouteille, \u00e9quipement informatique/\u00e9crans \u2192 STOP.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-14T12:18:48.300394",
+    "user": "status",
+    "agent": "Robot: X=5.90m Y=1.04m heading=-39.7\u00b0 dist=15655.6m. Mission: 1 min. | Chickens: 6 detection(s), 6 sick (Newcastle(6)). | Obstacles: 4 obstacle(s): seau, bac/conteneur plastique, surface sombre (table/plateforme), structure verticale (poteau/barri\u00e8re) \u2192 STOP.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-14T12:33:13.869762",
+    "user": "but i have one chiken",
+    "agent": "I monitor automated poultry farms with multiple birds. Do you need help with your chicken's health, or do you have questions about farm monitoring?",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-05-14T12:49:16.902817",
+    "user": "the status",
+    "agent": "Robot: X=6.90m Y=1.85m heading=-15.8\u00b0 dist=28.1m. Mission: 0 min. | Chickens: 1 detection(s), 1 sick (Newcastle(1)). | Obstacles: 1 obstacle(s): seau \u2192 STOP.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-17T23:30:29.162993",
+    "user": "the status",
+    "agent": "Robot: X=5.92m Y=2.14m heading=40.3\u00b0 dist=9.2m. Mission: 0 min. | Chickens: no disease scan done yet. | Obstacles: no obstacle scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-17T23:30:51.462488",
+    "user": "the status now",
+    "agent": "Robot: X=2.44m Y=3.78m heading=25.9\u00b0 dist=28.8m. Mission: 1 min. | Chickens: 1 detection(s), 1 sick (Coryza(1)). | Obstacles: no obstacle scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-17T23:31:10.716957",
+    "user": "the obstacles",
+    "agent": "Detected 31 obstacle(s): tables, chaises empil\u00e9es, chaises au sol, c\u00e2bles \u00e9lectriques, personnes assises, verres/bouteilles. Recommended action: STOP.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-05-18T00:17:29.523952",
+    "user": "the status",
+    "agent": "Robot: X=0.98m Y=1.83m heading=35.4\u00b0 dist=12.2m. Mission: 0 min. | Chickens: no disease scan done yet. | Obstacles: no obstacle scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-18T00:17:45.180794",
+    "user": "the status",
+    "agent": "Robot: X=4.24m Y=1.41m heading=-21.2\u00b0 dist=20.4m. Mission: 0 min. | Chickens: no disease scan done yet. | Obstacles: no obstacle scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-18T00:18:02.699348",
+    "user": "the status",
+    "agent": "Robot: X=7.80m Y=3.96m heading=-44.6\u00b0 dist=30.0m. Mission: 0 min. | Chickens: no disease scan done yet. | Obstacles: no obstacle scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-18T00:18:22.470321",
+    "user": "obtacles",
+    "agent": "Detected 6 obstacle(s): Moteur, porte, coussin/oreiller, couverture/tissu, \u00e9cran/moniteur, meuble/canap\u00e9. Recommended action: STOP.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-05-18T00:19:33.851016",
+    "user": "anomalie",
+    "agent": "Based on the last scan, 1 out of 1 chickens are sick. Diseases detected: Coryza(1). Scan performed at 2026-05-18 00:19.",
+    "intent": "scan_anomalies"
+  },
+  {
+    "timestamp": "2026-05-18T00:28:00.406747",
+    "user": "the status",
+    "agent": "Robot: X=7.38m Y=1.38m heading=40.8\u00b0 dist=743.0m. Mission: 0 min. | Chickens: no disease scan done yet. | Obstacles: no obstacle scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-18T00:28:16.068802",
+    "user": "the status",
+    "agent": "Robot: X=3.76m Y=1.15m heading=-42.1\u00b0 dist=1736.7m. Mission: 0 min. | Chickens: no disease scan done yet. | Obstacles: 6 obstacle(s): porte double, canap\u00e9/fauteuil, coussin/couverture.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-18T00:29:02.544769",
+    "user": "the status",
+    "agent": "Robot: X=3.80m Y=1.10m heading=43.9\u00b0 dist=4548.6m. Mission: 1 min. | Chickens: 2 detection(s), 2 sick (Coryza(2)). | Obstacles: 5 obstacle(s): Tremie, porte double, meuble/TV.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-18T00:29:28.053885",
+    "user": "send me the daily mail",
+    "agent": "Generating PDF report and sending to veterinarian and manager. Please wait.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-05-21T00:42:23.727859",
+    "user": "the obstacles",
+    "agent": "Detected 5 obstacle(s): personne, table/comptoir, pilier, chaises. Recommended action: STOP.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-05-21T00:43:10.007101",
+    "user": "the status",
+    "agent": "Robot: X=6.44m Y=1.85m heading=35.2\u00b0 dist=5249.6m. Mission: 1 min. | Chickens: 4 detection(s), 4 sick (Coryza(4)). | Obstacles: 3 obstacle(s): personne, table/comptoir, colonne.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-21T01:01:45.503679",
+    "user": "the obstacles",
+    "agent": "Detected 11 obstacle(s): personne, chaise, table, sac \u00e0 dos, pilier. Recommended action: STOP.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-05-21T01:02:01.173761",
+    "user": "the status",
+    "agent": "Robot: X=2.62m Y=3.31m heading=15.2\u00b0 dist=4718.7m. Mission: 1 min. | Chickens: 4 detection(s), 4 sick (Coryza(4)). | Obstacles: 9 obstacle(s): personne, personne, chaise.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-30T00:46:19.257782",
+    "user": "Chicken status?",
+    "agent": "Robot: X=0.00m Y=0.00m heading=0.0\u00b0 dist=0.0m. Mission: 9 min. | Chickens: no disease scan done yet. | Obstacles: no obstacle scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-05-30T00:51:04.470652",
+    "user": "score finale champions league 2011",
+    "agent": "I am PoulBot Assistant, specialized for poultry farm monitoring only. I can help you with chicken health, obstacles, robot navigation, and farm reports. Please ask me about the farm.",
+    "intent": "out_of_scope"
+  },
+  {
+    "timestamp": "2026-05-30T01:00:43.708397",
+    "user": "donne rscore finale champions league 2011",
+    "agent": "I am PoulBot Assistant, specialized for poultry farm monitoring only. I can help you with chicken health, obstacles, robot navigation, and farm reports. Please ask me about the farm.",
+    "intent": "out_of_scope"
+  },
+  {
+    "timestamp": "2026-06-04T10:24:03.573543",
+    "user": "fff",
+    "agent": "I didn't understand your request. Please ask me about chicken health, robot position, obstacles, farm monitoring, or reports.",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-06-05T00:22:23.700170",
+    "user": "how many birds",
+    "agent": "No disease scan data available yet. Please open the Camera screen to start monitoring.",
+    "intent": "scan_anomalies"
+  },
+  {
+    "timestamp": "2026-06-05T00:22:46.077696",
+    "user": "now",
+    "agent": "Based on the last scan, 1 out of 1 chickens are sick. Diseases detected: Fowlpox(1). Scan performed at 2026-06-05 00:22.",
+    "intent": "scan_anomalies"
+  },
+  {
+    "timestamp": "2026-06-05T12:03:46.772626",
+    "user": "chiken status",
+    "agent": "Robot: X=0.00m Y=0.00m heading=0.0\u00b0 dist=0.0m. Mission: 5 min. | Chickens: no disease scan done yet. | Obstacles: no obstacle scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-06-05T12:10:53.761022",
+    "user": "chiken status",
+    "agent": "Based on the last scan, 3 out of 3 chickens are sick. Diseases detected: Coryza(3). Scan performed at 2026-06-05 12:10.",
+    "intent": "scan_anomalies"
+  },
+  {
+    "timestamp": "2026-06-05T12:17:11.856860",
+    "user": "chiken status",
+    "agent": "No disease scan data available yet. Please open the Camera screen to start monitoring.",
+    "intent": "scan_anomalies"
+  },
+  {
+    "timestamp": "2026-06-05T13:59:05.110717",
+    "user": "Chicken status?",
+    "agent": "Robot: X=0.00m Y=0.00m heading=0.0\u00b0 dist=0.0m. Mission: 2 min. | Chickens: no disease scan done yet. | Obstacles: no obstacle scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-06-05T13:59:45.535613",
+    "user": "chiken status",
+    "agent": "Based on the last scan, 3 out of 3 chickens are sick. Diseases detected: Coryza(3). Scan performed at 2026-06-05 13:59.",
+    "intent": "scan_anomalies"
+  },
+  {
+    "timestamp": "2026-06-05T14:07:06.518487",
+    "user": "chiken status",
+    "agent": "Based on the last scan, 1 out of 1 chickens are sick. Diseases detected: Coryza(1). Scan performed at 2026-06-05 14:06.",
+    "intent": "scan_anomalies"
+  },
+  {
+    "timestamp": "2026-06-05T14:18:45.972163",
+    "user": "what is the obstacles detected",
+    "agent": "Detected 4 obstacle(s): seau, abreuvoir, corde/fil suspendu. Recommended action: GAUCHE.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-06-05T14:22:06.377287",
+    "user": "what is the obstacle detected",
+    "agent": "Detected 4 obstacle(s): seau, abreuvoir, b\u00e2ton/perchoir. Recommended action: GAUCHE.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-06-05T14:24:56.465621",
+    "user": "whats is the obstacles detected",
+    "agent": "Based on the last automatic scan, 5 obstacle(s) detected: seau, abreuvoir, abreuvoir, poteau/pilier. Last scan: 2026-06-05 14:24.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-06-05T14:26:38.738152",
+    "user": "what is the obstacle detected",
+    "agent": "Based on the last automatic scan, 5 obstacle(s) detected: seau/abreuvoir, abreuvoir sur pied, abreuvoir sur pied, tuyau/conduite. Last scan: 2026-06-05 14:26.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-06-05T14:34:47.719040",
+    "user": "obstacles detected",
+    "agent": "Detected 4 obstacle(s): seau, abreuvoir, tuyau/conduite. Recommended action: GAUCHE.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-06-09T10:44:38.117405",
+    "user": "give me the last anomalies detections",
+    "agent": "No disease scan data available yet. Please open the Camera screen to start monitoring.",
+    "intent": "scan_anomalies"
+  },
+  {
+    "timestamp": "2026-06-09T10:45:24.660745",
+    "user": "stored in the hitsory of our conversation",
+    "agent": "No anomaly scans have been performed in this session. Start a scan to detect chicken health issues and anomalies.",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-06-09T10:46:19.030122",
+    "user": "in 5/6/2026",
+    "agent": "I do not have access to historical records from 5/6/2026. I can only monitor current live data. Please request a new anomaly scan now.",
+    "intent": "conversation"
+  },
+  {
+    "timestamp": "2026-06-14T21:46:05.451312",
+    "user": "obstacles detected",
+    "agent": "Detected 4 obstacle(s): seau, tuyau/c\u00e2ble, mur/paroi. Recommended action: DROITE.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-06-14T21:50:28.166058",
+    "user": "obstacles detected",
+    "agent": "Detected 2 obstacle(s): seau, mur/coin. Recommended action: RECULER.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-06-14T22:15:42.664872",
+    "user": "give me the position of the robot",
+    "agent": "Robot: X=0.00m Y=0.00m heading=0.0\u00b0 dist=0.0m. Mission: 0 min. | Chickens: no disease scan done yet. | Obstacles: no obstacle scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-06-14T22:19:02.733140",
+    "user": "give me the chiken status",
+    "agent": "Robot: X=0.00m Y=0.00m heading=0.0\u00b0 dist=0.0m. Mission: 2 min. | Chickens: 1 detection(s), 1 sick (Coryza(1)). | Obstacles: no obstacle scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-06-14T22:20:46.669887",
+    "user": "chiken staus",
+    "agent": "Based on the last scan, 1 out of 1 chickens are sick. Diseases detected: Coryza(1). Scan performed at 2026-06-14 22:20.",
+    "intent": "scan_anomalies"
+  },
+  {
+    "timestamp": "2026-06-14T22:20:58.241638",
+    "user": "what is GPU",
+    "agent": "I am PoulBot Assistant, specialized for poultry farm monitoring only. I can help you with chicken health, obstacles, robot navigation, and farm reports. Please ask me about the farm.",
+    "intent": "out_of_scope"
+  },
+  {
+    "timestamp": "2026-06-14T22:22:34.091988",
+    "user": "Obstacles detected?",
+    "agent": "Detected 4 obstacle(s): \u00e9cran/moniteur, livre/document, chargeur/c\u00e2ble. Recommended action: STOP.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-06-14T22:24:58.577192",
+    "user": "Obstacles detected?",
+    "agent": "Detected 1 obstacle(s): seau. Recommended action: GAUCHE.",
+    "intent": "scan_obstacles"
+  },
+  {
+    "timestamp": "2026-06-14T22:26:43.542568",
+    "user": "Robot position?",
+    "agent": "Robot: X=0.00m Y=0.00m heading=0.0\u00b0 dist=0.0m. Mission: 0 min. | Chickens: no disease scan done yet. | Obstacles: no obstacle scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-06-14T22:27:04.231868",
+    "user": "status",
+    "agent": "Robot: X=0.00m Y=0.00m heading=0.0\u00b0 dist=0.0m. Mission: 0 min. | Chickens: no disease scan done yet. | Obstacles: no obstacle scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-06-14T22:32:33.781259",
+    "user": "Chicken status?",
+    "agent": "Robot: X=0.00m Y=0.00m heading=0.0\u00b0 dist=0.0m. Mission: 1 min. | Chickens: 4 detection(s), 4 sick (Coryza(4)). | Obstacles: no obstacle scan done yet.",
+    "intent": "status"
+  },
+  {
+    "timestamp": "2026-06-14T23:49:48.616412",
+    "user": "send me the report",
+    "agent": "Generating PDF report and sending to veterinarian and manager. Please wait.",
+    "intent": "report"
+  },
+  {
+    "timestamp": "2026-06-14T23:50:07.802207",
+    "user": "what is GPU?",
+    "agent": "I am PoulBot Assistant, specialized for poultry farm monitoring only. I can help you with chicken health, obstacles, robot navigation, and farm reports. Please ask me about the farm.",
+    "intent": "out_of_scope"
+  },
+  {
+    "timestamp": "2026-06-21T17:35:38.294049",
+    "user": "give how many sick chikens",
+    "agent": "Based on the last scan, 3 out of 3 chickens are sick. Diseases detected: Coryza(3). Scan performed at 2026-06-21 17:35.",
+    "intent": "scan_anomalies"
+  },
+  {
+    "timestamp": "2026-06-21T17:35:54.037873",
+    "user": "send then the report",
+    "agent": "Generating PDF report and sending to veterinarian and manager. Please wait.",
+    "intent": "report"
+  }
+]

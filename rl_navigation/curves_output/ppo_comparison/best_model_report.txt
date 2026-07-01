@@ -1,0 +1,83 @@
+===============================
+POULBOT PPO — MODEL COMPARISON REPORT
+===============================
+Generated: 2026-05-04
+Total sessions analyzed: 166
+Total steps logged:       365,474
+Date range:               2026-03-17 → 2026-04-22
+Sessions with zone data:  25
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BEST MODEL (by evaluation reward)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Checkpoint:       ppo_robot_220000_steps.zip
+  Timestep:         220,000 training steps
+  Mean eval reward: 820.13
+  Std eval reward:  437.79
+  Min eval reward:  -185.36
+  Max eval reward:  1109.22
+  Eval episodes:    10 × 500 steps
+
+  NOTE: Evaluations only cover checkpoints 200k–240k.
+        Best among all 30 checkpoints by evaluation: ppo_robot_220000_steps.zip
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BEST SESSION (by composite score)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  File:         ppo_log_20260330_115616.csv
+  Date:         20260330
+  Steps:        3231
+  Mean distance:0.4300m  (target: 0.43m)
+  Std distance: 0.00293m
+  In-target %:  100.0%  (0.4–0.5m zone)
+  Abs angle:    0.1610 rad
+  Action 0 %:   100.0%
+  Score:        99.8/100
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+EVALUATION REWARDS (200k–240k checkpoints)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  200k steps: mean=574.7  std=537.0
+  210k steps: mean=613.4  std=497.5
+  220k steps: mean=820.1  std=437.8  ← BEST
+  230k steps: mean=592.8  std=418.1
+  240k steps: mean=516.8  std=474.7
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TOP 5 BEST SESSIONS (composite score)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  #1  ppo_log_20260330_115616.csv
+       Steps=3231, MeanDist=0.4300m, Std=0.00293m, InTarget=100.0%, Score=99.8
+  #2  ppo_log_20260330_112120.csv
+       Steps=3232, MeanDist=0.4300m, Std=0.00295m, InTarget=100.0%, Score=99.8
+  #3  ppo_log_20260329_140505.csv
+       Steps=3231, MeanDist=0.4300m, Std=0.00293m, InTarget=100.0%, Score=99.8
+  #4  ppo_log_20260401_225020.csv
+       Steps=3232, MeanDist=0.4300m, Std=0.00300m, InTarget=100.0%, Score=99.8
+  #5  ppo_log_20260329_131124.csv
+       Steps=3232, MeanDist=0.4300m, Std=0.00294m, InTarget=100.0%, Score=99.8
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SESSION STATISTICS OVERVIEW
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Total sessions:         166
+  Good sessions (>80% in-target): 103 (62.0%)
+  Mean distance (all):    0.6096m
+  Median distance:        0.4300m
+  Best mean distance:     0.1758m
+  Worst mean distance:    1.5000m
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+RECOMMENDATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  PRIMARY:   Use ppo_robot_220000_steps.zip for deployment
+             → Best mean evaluation reward (820.1) across 10 episodes
+             → Stable performance (std=437.8)
+
+  FALLBACK:  best_model.zip (saved by SB3 callback = highest reward seen)
+
+  AVOID:     Checkpoints below 100k steps (unstable, variable distance)
+             Checkpoints 230k–240k (reward degrades after 220k)
+
+  TARGET BEHAVIOR: maintain 0.4–0.5m, action 0 dominant, >95% green zone
+===============================

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+camera_env/
+
+# Modèles lourds et données (trop gros pour GitHub)
+*.pt
+*.zip
+*.onnx
+*.pth
+*.npz
+datasets/
+runs/
+data/ppo_logs/
+
+# Flutter
+app/poulerie_app/build/
+app/poulerie_app/.dart_tool/
+
+# ROS2
+build/
+install/
+log/
+
+# Système
+.DS_Store
+*.log
