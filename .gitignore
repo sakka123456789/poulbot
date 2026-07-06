@@ -5,25 +5,42 @@ venv/
 .venv/
 camera_env/
 
-# Modèles lourds et données (trop gros pour GitHub)
-*.pt
-*.zip
-*.onnx
-*.pth
-*.npz
-datasets/
-runs/
-data/ppo_logs/
+# ── Datasets (trop volumineux → Google Drive) ─────────────────────────────
+detection/datasets/
+detection/runs/
+rl_navigation/data/ppo_logs/
 
-# Flutter
+# ── Formats binaires lourds toujours exclus ───────────────────────────────
+*.onnx
+*.npz
+
+# ── Modèles de base YOLO (re-téléchargeables en ligne, inutile de les versionner) ──
+detection/models/yolov8s.pt
+detection/models/yolov8s-cls.pt
+detection/models/yolo11s.pt
+detection/models/yolo26n.pt
+
+# ── Checkpoints intermédiaires PPO (gardés sur Google Drive) ─────────────
+rl_navigation/models/checkpoints/
+
+# ── Archives Flutter (binaires compilés, pas de source) ───────────────────
+app/app_version1.zip
+app/app_version_final.zip
+app/poulerie_app.zip
+
+# Flutter build artifacts
 app/poulerie_app/build/
 app/poulerie_app/.dart_tool/
 
-# ROS2
+# ── ROS2 build artifacts ──────────────────────────────────────────────────
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+rl_navigation/ros2/robot_sim/{urdf,worlds,launch,config}/
 build/
 install/
 log/
 
-# Système
+# ── Système ───────────────────────────────────────────────────────────────
 .DS_Store
 *.log
